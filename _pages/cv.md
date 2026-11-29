@@ -1,64 +1,66 @@
+
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
-{% include base_path %}
+[Download my curriculum vitae (PDF)]({{ '/files/Trevor-Block-CV.pdf' | relative_url }})
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Simon Fraser University**
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+- PhD in Linguistics, 2025–present
+- MA in Linguistics, 2019
+- BA in Cognitive Science (with Distinction), 2016
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Research Experience
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+**Research Assistant, Experimental Syntax Lab**  
+Simon Fraser University  
+Summer 2015 – present  
+Supervisor: Dr. Chung-hye Han
+
+## Academic Appointments
+
+**Sessional Instructor**  
+Department of Linguistics, Simon Fraser University
+
+**Mentor for Writing Centre Tutors**  
+Fall 2025 – Spring 2026
+
+**Writing Centre Tutor**  
+Fall 2019 – Spring 2023
+
+**Website Technician**  
+An Interactive Glossary of Linguistic Concepts  
+Fall 2021 – Spring 2022  
+Principal Investigator: Dr. Heather Bliss
+
+**Remote Teaching Consultant**  
+Summer 2020 – Spring 2021
+
+## Awards and Scholarships
+
+- SSHRC CGRS-D (2026–2029)
+- PhD Research Scholarship (2025–2026)
+- Graduate Fellowship (2025–2026)
+- Travel & Minor Research Award (2018)
+- Graduate Fellowship (2017)
+- Special Graduate's Entrance Scholarship (2017)
+- SSHRC CGRS-M (2016–2017)
+- Special Graduate Entrance Scholarship (2016)
+- Graduate Fellowship (2016)
+- Undergraduate Open Scholarship (2016)
+
+## Research Methods and Technical Skills
+
+**Experiment creation:** Experiment Builder, PsychoPy, PCIbex
+
+**Data analysis:** DataViewer, R
+
+**Scripting:** Python
+
+**Eye-tracking equipment:** EyeLink 1000 Plus

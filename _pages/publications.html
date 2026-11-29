@@ -1,36 +1,58 @@
+
 ---
-layout: archive
+layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<h2>Journal Articles</h2>
 
-{% include base_path %}
+<p>
+Han, Chung-hye, <strong>Trevor Block</strong>, et al. (2026).
+Resumptive pronouns form on-line dependencies with fillers in English:
+Evidence from the Maze task.
+<em>Glossa Psycholinguistics</em>, 5(1).
+</p>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<p>
+Han, Chung-hye, <strong>Trevor Block</strong>, et al. (2025).
+Underspecified <em>they</em> becomes specified early in sentence processing.
+<em>Language, Cognition and Neuroscience</em>, 1–19.
+</p>
 
+<p>
+Moulton, Keir, <strong>Trevor Block</strong>, et al. (2022).
+Bound variable singular <em>they</em> is underspecified:
+The case of <em>all</em> vs. <em>every</em>.
+<em>Frontiers in Psychology</em>.
+</p>
 
+<p>
+Han, Chung-hye, Keir Moulton, <strong>Trevor Block</strong>, et al. (2021).
+Pronouns are as sensitive to structural constraints as reflexives in early processing:
+Evidence from visual world paradigm eye-tracking.
+<em>Frontiers in Psychology</em>.
+</p>
 
+<p>
+Moulton, Keir, Chung-hye Han, <strong>Trevor Block</strong>, et al. (2020).
+Singular <em>they</em> in context.
+<em>Glossa: A Journal of General Linguistics</em>, 5(1), 122.
+</p>
+
+<h2>Theses</h2>
+
+<p>
+<strong>Block, Trevor.</strong> (2019).
+<em>Interspeaker Variation in the Syntactic Processing of Referential Singular They.</em>
+MA thesis, Simon Fraser University.
+</p>
+
+<h2>Edited Proceedings</h2>
+
+<p>
+Kim, Kyeong-min, Pocholo Umbal, <strong>Trevor Block</strong>, et al. (Eds.). (2016).
+<em>Proceedings of the 33rd West Coast Conference on Formal Linguistics (WCCFL 33).</em>
+Cascadilla Proceedings Project.
+</p>
