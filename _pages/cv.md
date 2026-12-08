@@ -7,10 +7,10 @@ author_profile: true
 
 [Download my curriculum vitae (PDF)](/files/Trevor-Block-CV.pdf)
 
-## Education
-
-**Simon Fraser University**
-
-- PhD in Linguistics, 2025–present
-- MA in Linguistics, 2019
-- BA in Cognitive Science (with Distinction), 2016
+<iframe
+  src="/files/Trevor-Block-CV.pdf"
+  width="100%"
+  height="1000px"
+  style="border: none;"
+  title="Trevor Block - Curriculum Vitae">
+</iframe>
