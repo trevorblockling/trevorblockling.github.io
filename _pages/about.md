@@ -7,9 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student in the Department of Linguistics at Simon Fraser University, where I am a research assistant in the Experimental Syntax Lab (XSyn) under the supervision of Dr. Chung-hye Han.
-
-I am also a sessional instructor at Simon Fraser University, with teaching experience in syntax, semantics, morphology, formal linguistics, first language acquisition, and linguistic argumentation.
+I am a PhD student and sessional instructor in the Department of Linguistics at Simon Fraser University, where I am a research assistant in the Experimental Syntax Lab (XSyn) under the supervision of Dr. Chung-hye Han.
 
 ## Research Interests
 
