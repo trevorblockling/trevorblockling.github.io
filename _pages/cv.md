@@ -5,7 +5,7 @@ permalink: /cv/
 author_profile: true
 ---
 
-[Download my curriculum vitae (PDF)]({{ '/files/Trevor-Block-CV.pdf' | relative_url }})
+[Download my curriculum vitae (PDF)](/files/Trevor-Block-CV.pdf)
 
 ## Education
 
